@@ -20,7 +20,7 @@ fn app_error_to_snag(error: AppError) -> Snag {
   case error {
     NoArgumentsProvided ->
       snag.new(
-        "No agent names provided.\n\nUsage: gleam run -- <agent1> [agent2] ...\n\nExample:\n  gleam run -- gleam-pro\n  gleam run -- gleam-pro typescript-pro",
+        "No agent names provided.\n\nUsage: gleam run -- <agent1> [agent2] ...\n\nExample:\n  gleam run -- gleam-pro\n  gleam run -- gleam-pro",
       )
     SourceFileNotFound(filename) ->
       snag.new("Source file not found: " <> filename)
